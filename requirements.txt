@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-core
+langgraph
+langchain-google-genai
+google-generativeai
+tavily-python
+rich
+pydantic
+langchain-openai
+langchain-mcp-adapters
